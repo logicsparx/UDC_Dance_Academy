@@ -1,0 +1,120 @@
+body{
+    background-position:center;
+    background:linear-gradient(black,grey,grey,grey,grey,grey,black);
+    display: block;
+    
+}
+#top{
+    background-color:grey;
+    text-align:center;
+    cursor:default;
+    border-radius: 10px;
+    font-family:Times New Roman;
+    padding:1px;
+    box-shadow:20px 20px 50px 10px white inset;
+    color:black;
+}
+img{
+  width: 100%;
+  max-height: 70vh;
+  object-fit: cover;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 15px;
+  border-radius: 30%;
+  background-color: rgb(246, 246, 246);
+}
+.navbar a {
+    
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bolder;
+  color: rgb(0, 0, 0);
+  padding: 8px 16px;
+  border-radius: 20px;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  background: black;
+  color: white;
+  box-shadow: 0 0 5px rgb(226, 125, 125),
+    0 0 25px rgb(216, 112, 112),0 0 50px rgb(212, 116, 116);
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+h4{
+    margin-top: 10px;
+    margin-bottom: 15px;
+    text-align: center;
+    background-color:white;
+    cursor: default;
+    font-size: 21px;
+    border:2px dashed black;
+}
+.but{
+    text-align:center;
+    color:black;
+}
+.last{
+    text-align:center;
+    color:white;
+    font-size:30px;
+}
+.con{
+    margin-top:20px;
+}
+h3{
+    font-size:20px;
+    color:lime;
+}
+h2{
+    color: white;
+    text-shadow: 0 0 5px black;
+}
+footer{
+    background-color: rgb(0, 0, 0);
+    text-align: center;
+    font-size:20px;
+    border: 5px double rgb(201, 197, 197);
+    border-radius: 0%;
+    color: white;
+    height: 25px;
+}
+@media(min-width:758px) {
+    #top{
+        padding:-10px;
+        font-size:28px;
+    }
+    img{
+        height:600px;
+    }
+    h4{
+        padding:15px;
+        font-size: 30px;
+        margin-bottom: 30px;
+    }
+    h3{
+        font-size: 30px;
+    }
+    ul li{
+        font-size:25px;
+        list-style:none;   
+        padding: 10px;
+    }
+    .con{
+        margin-top:30px;
+    }
+}

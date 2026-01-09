@@ -1,0 +1,287 @@
+h2{
+    text-align: center;
+    font-size:35px;
+    box-shadow: 0px 0px 5px 3px grey inset;
+    border-radius: 5px;
+    border: 4px double black; 
+    padding: 20px;
+}
+div.d1{
+    box-shadow: 0px 0px 5px 8px rgb(68, 214, 195) ;
+    border: 2px dashed black;
+    border-radius: 50px;
+    margin-bottom: 15px;
+    padding: 20px;
+}
+div.d2{
+    margin-top: 15px;
+    box-shadow: 0px 0px 5px 8px rgb(68, 214, 195) ;
+    border: 2px dashed black;
+    text-align: right;
+    border-radius: 50px;
+    margin-bottom: 15px;
+    padding: 20px;
+}
+div.d3{
+    margin-top: 15px;
+    box-shadow: 0px 0px 5px 8px rgb(68, 214, 195) ;
+    border: 2px dashed black;
+    border-radius: 50px;
+    margin-bottom: 15px;
+    padding: 20px;
+}
+div.d4{
+    margin-top: 15px;
+    box-shadow: 0px 0px 5px 8px rgb(68, 214, 195) ;
+    border: 2px dashed black;
+    text-align: right;
+    border-radius: 50px;
+    margin-bottom: 15px;
+    padding: 20px;
+}
+div.d5{
+    margin-top: 15px;
+    box-shadow: 0px 0px 5px 8px rgb(68, 214, 195) ;
+    border: 2px dashed black;
+    border-radius: 50px;
+    margin-bottom: 15px;
+    padding: 20px;
+}
+div.d6{
+    margin-top: 15px;
+    box-shadow: 0px 0px 5px 8px rgb(68, 214, 195) ;
+    border: 2px dashed black;
+    text-align: right;
+    border-radius: 50px;
+    margin-bottom: 15px;
+    padding: 20px;
+}
+div p.p1{
+    font-weight: bold;
+    margin-left: 50px;
+    margin-top: -30px;
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+div p.p2{
+    font-weight: bold;
+    margin-right: 50px;
+    margin-top: -30px;
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+div p.p3{
+    font-weight: bold;
+    margin-left: 50px;
+    margin-top: -30px;
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+div p.p4{
+    font-weight: bold;
+    margin-right: 50px;
+    margin-top: -30px;
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+div p.p5{
+    font-weight: bold;
+    margin-left: 50px;
+    margin-top: -30px;
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+div p.p6{
+    font-weight: bold;
+    margin-right: 50px;
+    margin-top: -30px;
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+div h4{
+    margin-top: 10px;
+    font-size: 25px;
+    text-shadow: 0px 0px 8px rgb(230, 105, 105);
+    text-align: center;
+}
+a{
+    font-size:20px;
+    border-radius: 50px;
+    padding: 5px;
+    color:darkblue;
+    text-decoration: none;
+    font-weight: bolder;
+    margin-left: 50px;
+}
+.navbar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 15px;
+}
+
+.navbar a {
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  color: darkblue;
+  padding: 8px 16px;
+  border-radius: 20px;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  background: black;
+  color: white;
+  box-shadow: 0 0 5px rgb(226, 125, 125),
+    0 0 25px rgb(216, 112, 112),0 0 50px rgb(212, 116, 116);
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .navbar {
+    align-items: center;
+  }
+}
+
+.h{
+    margin-left: 380px;
+    font-size: larger;
+}
+.h:hover{
+    color:black;
+    border-radius:50px;
+    font-size:x-large;
+    text-decoration: underline;
+}
+.h22{
+    text-decoration: overline;
+    font-size: larger;
+}
+.h23{
+    font-size: larger; 
+}
+.h23:hover{
+    color:black;
+    border-radius:50px;
+    font-size: x-large;
+    text-decoration: underline;
+}
+hr{
+    background-color: black;
+    padding: 1px;
+    width: 500px;
+    height: 5px;
+    border-radius: 50%;
+}
+.h1{
+    float: right;
+    width: 25%;
+    margin-top:-55px;
+    margin-right: 100px;
+    border-radius: 50px;
+    border: 3px double black; 
+}
+.h2{
+    float: left;
+    width: 16%;
+    margin-top: -79px;
+    margin-left: 150px;
+    border-radius: 50px;
+    border: 3px double black; 
+}
+.h3{
+    float: right;
+    width: 26%;
+    margin-top:-65px;
+    margin-right: 130px;
+    border-radius: 50px;
+    border: 3px double black; 
+}
+.h4{
+    float: left;
+    width: 26%;
+    margin-top: -70px;
+    margin-left: 120px;
+    border-radius: 50px;
+    border: 3px double black; 
+}
+.h5{
+    float: right;
+    width: 22%;
+    margin-top:-80px;
+    margin-right: 150px;
+    border-radius: 50px;
+    border: 3px double black;
+}
+.h6{
+    float: left;
+    width: 25%;
+    margin-top: -80px;
+    margin-left: 100px;
+    border-radius: 50px;
+    border: 3px double black;
+}
+/* ===== MOBILE RESPONSIVE FIX FOR UDC COURSE PAGE ===== */
+@media (max-width: 768px) {
+
+  /* Course images alignment */
+  .h1, .h2, .h3, .h4, .h5, .h6 {
+    float: none;
+    width: 85%;
+    margin: 15px auto;
+    display: block;
+  }
+
+  /* Remove negative margins on mobile */
+  .h1, .h2, .h3, .h4, .h5, .h6 {
+    margin-top: 10px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* Text blocks alignment */
+  div.d1, div.d2, div.d3,
+  div.d4, div.d5, div.d6 {
+    text-align: center;
+    padding: 15px;
+  }
+
+  /* Paragraph alignment fix */
+  div p.p1, div p.p2, div p.p3,
+  div p.p4, div p.p5, div p.p6 {
+    margin: 10px 0;
+    font-size: 16px;
+  }
+
+  /* Horizontal rule scaling */
+  hr {
+    width: 80%;
+  }
+
+}
+.navbar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 15px;
+}
+
+.navbar a {
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  color: darkblue;
+  padding: 8px 16px;
+  border-radius: 20px;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  background: black;
+  color: white;
+  box-shadow: 0 0 5px rgb(226, 125, 125),
+    0 0 25px rgb(216, 112, 112),0 0 50px rgb(212, 116, 116);
+}

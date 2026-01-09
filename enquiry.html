@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Enquiry Form</title>
+    <link rel="icon" href="udc.jpg" style="width: fit-content;">
+    <link rel="stylesheet" href="enquiry.css">
+</head>
+<body>
+<nav class="navbar">
+  <a href="index.html">Home</a>
+  <a href="aboutudc.html">About</a>
+  <a href="udccourse.html">Courses</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="enquiry.html" class="active">Enquiry</a>
+</nav>
+
+<br><hr color="black" width="570px"><br>
+    <center>
+     <form method="POST" name=" ">
+        <h2>Admission Enquiry</h2>
+        <label for="text">Enter your first name</label>
+        <input type="text" name="FName" placeholder="First Name" required>
+        <br> <br>
+       
+        <label for="text">Enter your last name</label>
+        <input type="text" name="LName" placeholder="Last Name" required>
+        <br> <br>
+        
+        <label for="DOB">select your date of birth</label>&nbsp
+        <input type="date" name="DOB" placeholder="DOB" required>
+        <br> <br>
+        
+        <label for"Gender">Gender</label>
+        <select name="select">
+            <option value="">Male</option>
+            <option value="">Female</option>
+            <option value="">Other</option>
+        </select>
+      <br> <br>
+        <label for="number">Enter your mobile number</label>
+        <input type="number" name="mob" placeholder="Mobile Number" required>
+        <br> <br>
+       
+        <label for="email">Enter your E-mail</label>
+        <input type="email" name="email" placeholder="E-mail">
+        <br> <br>
+        
+        <h4>Select dance type which you want to learn:<h4>
+        <label for="checkbox">1.HipHop</label>
+        <input type="checkbox" name="hiphop">
+        <br>
+        
+        <label for="checkbox">2.Krumping</label>
+        <input type="checkbox" name="krumping">
+        <br>
+        
+        <label for="checkbox">3.Lyrical</label>
+        <input type="checkbox" name="lyrical">
+        <br>
+        
+        <label for="checkbox">4.belly</label>
+        <input type="checkbox" name="belly">
+        <br>
+        
+        <label for="checkbox">5.Jazz</label>
+        <input type="checkbox" name="jazz">
+        <br>
+        
+        <label for="checkbox">6.Bharatnatyam</label>
+        <input type="checkbox" name="BNatyam">
+        <br>
+        
+        <label for="checkbox">7.No Idea about dance types</label>
+        <input type="checkbox" name="NoIdea">
+        <br> <br>
+      
+      <button type="submit" name="submit">Submit</button>
+      
+     <button type="back"><a href="index.html">Go Back</a></button>
+     </form>
+    </center>
+</script>
+
+</body>
+</html>

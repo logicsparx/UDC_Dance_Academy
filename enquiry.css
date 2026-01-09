@@ -1,0 +1,91 @@
+form{
+    box-shadow: 0 0 5px grey,
+    0 0 25px grey,0 0 50px grey;
+    margin-top:50px;
+    margin-bottom:50px;
+    margin-right:20px;
+    margin-left:20px;
+    border-top-right-radius:20px;
+    border-top-left-radius:20px;
+    border-bottom-right-radius:10px;
+    border-bottom-left-radius:10px;
+}
+a{
+    text-decoration:none;
+    color:white;
+    padding-left:36px;
+    padding-right:36px;
+}
+a:hover{
+    background-color:grey;
+    color:black;
+    cursor:pointer;
+}
+input{
+    border-radius:10px;
+    padding:5px;
+    color:green;
+    font-weight:bold;
+}
+input:hover{
+    text-align:center;
+    border:2px solid blue;
+}
+label{
+    font-size:15px;
+    color:gray;
+}
+button{
+    background-color:grey;
+    box-shadow: 0 0 5px skyblue;
+    color:white;
+    margin:15px;
+    padding:8px;
+    border:2px solid cyan;
+    border-radius:4px;   
+    font-weight:bold;
+    width:150px;
+}
+button:hover{
+    box-shadow: 0 0 5px grey,
+    0 0 25px grey;
+    background-color:grey;
+    color:black;
+    cursor:pointer;
+    
+}
+h2{
+    box-shadow: 0 0 5px grey;
+    border:2px solid black;
+    border-radius:2px;
+    border-top-right-radius:20px;
+    border-top-left-radius:20px;
+    padding:8px;
+}
+h4{
+    margin:5px;
+}
+.navbar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 15px;
+}
+
+.navbar a {
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  color: darkblue;
+  padding: 8px 16px;
+  border-radius: 20px;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  background: black;
+  color: white;
+  box-shadow: 0 0 5px rgb(226, 125, 125),
+    0 0 25px rgb(216, 112, 112),0 0 50px rgb(212, 116, 116);
+}
